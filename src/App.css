@@ -14,15 +14,79 @@ h3 {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+}
+
+.brandLogo {
+  width: 130px;
+  height: auto;
+  display: block;
 }
 
 .navBar ul {
   display: flex;
+  align-items: center;
+  flex-wrap: wrap;
   gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.navBar ul > li {
-  list-style-type: none;
+.navBar li,
+.navBar a {
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.navBar a:hover {
+  color: var(--cobalt);
+}
+
+.navBar input {
+  background: white;
+  border: 1px solid #dddfe8;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: var(--navy);
+  font: inherit;
+}
+
+.navBar button {
+  background: var(--yellow);
+  color: var(--navy);
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.testButton {
+  background: var(--yellow);
+  color: var(--navy);
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.navBar button:hover {
+  background: var(--peach);
+}
+
+.testButton:hover {
+  background: var(--peach);
 }
 
 .mainCardImagesContainer {
@@ -54,4 +118,10 @@ h3 {
 
 .mainCards h1 {
   margin: 0;
+}
+
+.brandLogo {
+  width: 130px;
+  height: auto;
+  display: block;
 }

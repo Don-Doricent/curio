@@ -1,3 +1,3 @@
 export default function MyButton() {
-  return <button>I'm a button</button>;
+  return <button className="testButton">TEST BUTTON</button>;
 }

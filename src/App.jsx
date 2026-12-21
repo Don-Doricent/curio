@@ -6,7 +6,11 @@ function App() {
   return (
     <main>
       <nav className="navBar">
-        <img src="#" alt="mediaAppLogo" />
+        <img
+          src="/brand/curio-logo.svg"
+          alt="mediaAppLogo"
+          className="brandLogo"
+        />
         <ul>
           <li>Home</li>
           <li>Movies</li>
@@ -24,7 +28,6 @@ function App() {
         <button type="submit">Search</button>
         <i class="fa fa-bookmark-o"></i>
       </nav>
-      <h1>MediaApp</h1>
       <MainCard />
       <p>Discover movies you'll want to watch next.</p>
       <MyButton />
