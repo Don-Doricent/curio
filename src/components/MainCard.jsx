@@ -1,7 +1,9 @@
+import interstellar from "../images/interStellar.jpg";
+
 export default function MainCard() {
   return (
     <section className="mainCardImagesContainer">
-      <img src="src/images/interStellar.jpg" alt="images for main movies" />
+      <img src={interstellar} alt="Interstellar" />
 
       <section className="mainCards">
         <h1>Interstellar</h1>
