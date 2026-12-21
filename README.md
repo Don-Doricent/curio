@@ -1,16 +1,39 @@
-# React + Vite
+# CURIO
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+*Follow your curiosity.*
 
-Currently, two official plugins are available:
+Curio is a media discovery platform designed to help people discover, explore and keep track of movies, television shows, books and podcasts in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The goal is to make discovering something new feel less overwhelming and more personal, while creating a space for people to connect over the stories and experiences they enjoy.
 
-## React Compiler
+## Planned features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Discover trending and popular media across multiple categories.
+- Personalized recommendations based on interests and viewing, reading and listening history.
+- Search and filter movies, TV shows, books and podcasts.
+- Build personal collections, watchlists and reading lists.
+- Track completed media and discover related content.
+- Find where movies and television shows are available to stream.
 
-## Expanding the ESLint configuration
+## Afterword
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Afterword is Curio's planned review and discussion space. Users will be able to rate media, write reviews, share personal reflections and participate in conversations with others.
+
+## Development
+
+Curio is currently in early development, starting with movie discovery before expanding into other media categories.
+
+## Tech stack
+
+React, JavaScript, CSS and Vite.
+
+## Running locally
+
+```bash
+git clone https://github.com/Don-Doricent/curio.git
+cd curio
+npm install
+npm run dev
+```
+
+Developed by [Donald Doricent](https://github.com/Don-Doricent).
