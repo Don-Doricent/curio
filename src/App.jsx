@@ -1,4 +1,5 @@
 import MyButton from "./components/Button";
+import MainCard from "./components/MainCard";
 import "/src/App.css";
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
         <i class="fa fa-bookmark-o"></i>
       </nav>
       <h1>MediaApp</h1>
+      <MainCard />
       <p>Discover movies you'll want to watch next.</p>
       <MyButton />
     </main>

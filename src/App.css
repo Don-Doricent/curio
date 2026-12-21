@@ -1,3 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
 .navBar {
   display: flex;
   justify-content: space-between;
@@ -11,4 +23,35 @@
 
 .navBar ul > li {
   list-style-type: none;
+}
+
+.mainCardImagesContainer {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.mainCardImagesContainer img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  filter: brightness(65%);
+}
+
+.mainCards {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  max-width: 70%;
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  color: white;
+  gap: 12px;
+}
+
+.mainCards h1 {
+  margin: 0;
 }
